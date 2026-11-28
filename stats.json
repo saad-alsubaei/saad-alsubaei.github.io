@@ -1,12 +1,12 @@
 {
- "updated": "2026-11-28T17:58Z",
- "total": 521,
- "last28": 521,
+ "updated": "2026-11-28T22:01Z",
+ "total": 523,
+ "last28": 523,
  "countries": [
   {
    "code": "SA",
    "name": "Saudi Arabia",
-   "count": 444
+   "count": 445
   },
   {
    "code": "EG",
@@ -16,7 +16,7 @@
   {
    "code": "DZ",
    "name": "Algeria",
-   "count": 6
+   "count": 7
   },
   {
    "code": "US",
