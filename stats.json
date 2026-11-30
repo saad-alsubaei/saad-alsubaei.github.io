@@ -1,7 +1,7 @@
 {
- "updated": "2026-11-30T17:21Z",
- "total": 550,
- "last28": 550,
+ "updated": "2026-11-30T19:25Z",
+ "total": 551,
+ "last28": 551,
  "countries": [
   {
    "code": "SA",
@@ -11,7 +11,7 @@
   {
    "code": "EG",
    "name": "Egypt",
-   "count": 23
+   "count": 24
   },
   {
    "code": "DZ",
