@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-07T15:27Z",
- "total": 582,
- "last28": 582,
+ "updated": "2026-12-07T19:44Z",
+ "total": 584,
+ "last28": 584,
  "countries": [
   {
    "code": "SA",
@@ -129,6 +129,11 @@
    "count": 1
   },
   {
+   "code": "RU",
+   "name": "Russia",
+   "count": 1
+  },
+  {
    "code": "SD",
    "name": "Sudan",
    "count": 1
@@ -136,6 +141,11 @@
   {
    "code": "TN",
    "name": "Tunisia",
+   "count": 1
+  },
+  {
+   "code": "TR",
+   "name": "Turkey",
    "count": 1
   }
  ]
