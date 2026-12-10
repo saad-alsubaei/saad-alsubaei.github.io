@@ -14,7 +14,7 @@
   {
    "id": "PLNXK540AH9iM",
    "title": "فوائد قصيرة",
-   "count": 9
+   "count": 10
   },
   {
    "id": "PLWrGoBQ2cm_A",
@@ -84,6 +84,19 @@
  ],
  "videos": [
   {
+   "yt": "W3R8BPJo5lI",
+   "title": "المكتبة الرقمية | د. سعد بن ضيدان السبيعي.",
+   "date": "2026-12-10",
+   "dur": 85,
+   "short": true,
+   "lists": [
+    "PLNXK540AH9iM"
+   ],
+   "pos": {
+    "PLNXK540AH9iM": 0
+   }
+  },
+  {
    "yt": "_ICYhY1If7I",
    "title": "(تحرير) رواية قبيصة بن عقبة السوائي عن سفيان الثوري | د. سعد بن ضيدان السبيعي.",
    "date": "2026-11-18",
@@ -106,7 +119,7 @@
     "PLNXK540AH9iM"
    ],
    "pos": {
-    "PLNXK540AH9iM": 0
+    "PLNXK540AH9iM": 1
    }
   },
   {
@@ -119,7 +132,7 @@
     "PLNXK540AH9iM"
    ],
    "pos": {
-    "PLNXK540AH9iM": 1
+    "PLNXK540AH9iM": 2
    }
   },
   {
@@ -197,7 +210,7 @@
     "PLNXK540AH9iM"
    ],
    "pos": {
-    "PLNXK540AH9iM": 2
+    "PLNXK540AH9iM": 3
    }
   },
   {
@@ -288,7 +301,7 @@
     "PLNXK540AH9iM"
    ],
    "pos": {
-    "PLNXK540AH9iM": 3
+    "PLNXK540AH9iM": 4
    }
   },
   {
@@ -314,7 +327,7 @@
     "PLNXK540AH9iM"
    ],
    "pos": {
-    "PLNXK540AH9iM": 4
+    "PLNXK540AH9iM": 5
    }
   },
   {
@@ -327,7 +340,7 @@
     "PLNXK540AH9iM"
    ],
    "pos": {
-    "PLNXK540AH9iM": 5
+    "PLNXK540AH9iM": 6
    }
   },
   {
@@ -340,7 +353,7 @@
     "PLNXK540AH9iM"
    ],
    "pos": {
-    "PLNXK540AH9iM": 6
+    "PLNXK540AH9iM": 7
    }
   },
   {
@@ -353,7 +366,7 @@
     "PLNXK540AH9iM"
    ],
    "pos": {
-    "PLNXK540AH9iM": 7
+    "PLNXK540AH9iM": 8
    }
   },
   {
@@ -3662,7 +3675,7 @@
     "PLNXK540AH9iM"
    ],
    "pos": {
-    "PLNXK540AH9iM": 8
+    "PLNXK540AH9iM": 9
    }
   },
   {
@@ -4618,5 +4631,5 @@
    }
   }
  ],
- "updated": "2026-12-03T05:55Z"
+ "updated": "2026-12-10T20:06Z"
 }
