@@ -14,7 +14,7 @@
   {
    "id": "PLNXK540AH9iM",
    "title": "فوائد قصيرة",
-   "count": 10
+   "count": 12
   },
   {
    "id": "PLWrGoBQ2cm_A",
@@ -84,6 +84,32 @@
  ],
  "videos": [
   {
+   "yt": "gJo3VeQiZSU",
+   "title": "قصة رجل في (النزع الأخير) | د. سعد بن ضيدان السبيعي.",
+   "date": "2026-12-10",
+   "dur": 129,
+   "short": true,
+   "lists": [
+    "PLNXK540AH9iM"
+   ],
+   "pos": {
+    "PLNXK540AH9iM": 0
+   }
+  },
+  {
+   "yt": "wqV3aAmgECE",
+   "title": "فائدة من قلب الحدث (روضة خريم). | د. سعد بن ضيدان السبيعي.",
+   "date": "2026-12-10",
+   "dur": 58,
+   "short": true,
+   "lists": [
+    "PLNXK540AH9iM"
+   ],
+   "pos": {
+    "PLNXK540AH9iM": 1
+   }
+  },
+  {
    "yt": "W3R8BPJo5lI",
    "title": "المكتبة الرقمية | د. سعد بن ضيدان السبيعي.",
    "date": "2026-12-10",
@@ -93,7 +119,7 @@
     "PLNXK540AH9iM"
    ],
    "pos": {
-    "PLNXK540AH9iM": 0
+    "PLNXK540AH9iM": 2
    }
   },
   {
@@ -119,7 +145,7 @@
     "PLNXK540AH9iM"
    ],
    "pos": {
-    "PLNXK540AH9iM": 1
+    "PLNXK540AH9iM": 3
    }
   },
   {
@@ -132,7 +158,7 @@
     "PLNXK540AH9iM"
    ],
    "pos": {
-    "PLNXK540AH9iM": 2
+    "PLNXK540AH9iM": 4
    }
   },
   {
@@ -210,7 +236,7 @@
     "PLNXK540AH9iM"
    ],
    "pos": {
-    "PLNXK540AH9iM": 3
+    "PLNXK540AH9iM": 5
    }
   },
   {
@@ -301,7 +327,7 @@
     "PLNXK540AH9iM"
    ],
    "pos": {
-    "PLNXK540AH9iM": 4
+    "PLNXK540AH9iM": 6
    }
   },
   {
@@ -327,7 +353,7 @@
     "PLNXK540AH9iM"
    ],
    "pos": {
-    "PLNXK540AH9iM": 5
+    "PLNXK540AH9iM": 7
    }
   },
   {
@@ -340,7 +366,7 @@
     "PLNXK540AH9iM"
    ],
    "pos": {
-    "PLNXK540AH9iM": 6
+    "PLNXK540AH9iM": 8
    }
   },
   {
@@ -353,7 +379,7 @@
     "PLNXK540AH9iM"
    ],
    "pos": {
-    "PLNXK540AH9iM": 7
+    "PLNXK540AH9iM": 9
    }
   },
   {
@@ -366,7 +392,7 @@
     "PLNXK540AH9iM"
    ],
    "pos": {
-    "PLNXK540AH9iM": 8
+    "PLNXK540AH9iM": 10
    }
   },
   {
@@ -3675,7 +3701,7 @@
     "PLNXK540AH9iM"
    ],
    "pos": {
-    "PLNXK540AH9iM": 9
+    "PLNXK540AH9iM": 11
    }
   },
   {
@@ -4631,5 +4657,5 @@
    }
   }
  ],
- "updated": "2026-12-10T20:06Z"
+ "updated": "2026-12-11T02:23Z"
 }
