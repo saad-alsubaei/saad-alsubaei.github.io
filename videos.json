@@ -14,7 +14,7 @@
   {
    "id": "PLNXK540AH9iM",
    "title": "فوائد قصيرة",
-   "count": 14
+   "count": 16
   },
   {
    "id": "PLWrGoBQ2cm_A",
@@ -84,6 +84,32 @@
  ],
  "videos": [
   {
+   "yt": "dBuG3aVEKA8",
+   "title": "(حفر العتش) في مذاكرات رحلة هاملتون قبل أكثر من ١٠٠ عام!. | د. سعد بن ضيدان السبيعي -حفظه الله-.",
+   "date": "2026-12-12",
+   "dur": 340,
+   "short": false,
+   "lists": [
+    "PLNXK540AH9iM"
+   ],
+   "pos": {
+    "PLNXK540AH9iM": 0
+   }
+  },
+  {
+   "yt": "HE5AJzmrP3Q",
+   "title": "ثلاث مسائل عن شهر (رجب) | د. سعد بن ضيدان السبيعي -حفظه الله-.",
+   "date": "2026-12-12",
+   "dur": 188,
+   "short": false,
+   "lists": [
+    "PLNXK540AH9iM"
+   ],
+   "pos": {
+    "PLNXK540AH9iM": 1
+   }
+  },
+  {
    "yt": "50zYJ73REGI",
    "title": "هلاك أمتي في (اللبن) | د. سعد بن ضيدان السبيعي -حفظه الله-.",
    "date": "2026-12-12",
@@ -101,7 +127,7 @@
     "PLNXK540AH9iM"
    ],
    "pos": {
-    "PLNXK540AH9iM": 0
+    "PLNXK540AH9iM": 2
    }
   },
   {
@@ -109,12 +135,12 @@
    "title": "ثلاث مسائل عن شهر (رجب) | د. سعد بن ضيدان السبيعي -حفظه الله-.",
    "date": "2026-12-12",
    "dur": 181,
-   "short": true,
+   "short": false,
    "lists": [
     "PLNXK540AH9iM"
    ],
    "pos": {
-    "PLNXK540AH9iM": 1
+    "PLNXK540AH9iM": 3
    }
   },
   {
@@ -127,7 +153,7 @@
     "PLNXK540AH9iM"
    ],
    "pos": {
-    "PLNXK540AH9iM": 2
+    "PLNXK540AH9iM": 4
    }
   },
   {
@@ -140,7 +166,7 @@
     "PLNXK540AH9iM"
    ],
    "pos": {
-    "PLNXK540AH9iM": 3
+    "PLNXK540AH9iM": 5
    }
   },
   {
@@ -153,7 +179,7 @@
     "PLNXK540AH9iM"
    ],
    "pos": {
-    "PLNXK540AH9iM": 4
+    "PLNXK540AH9iM": 6
    }
   },
   {
@@ -179,7 +205,7 @@
     "PLNXK540AH9iM"
    ],
    "pos": {
-    "PLNXK540AH9iM": 5
+    "PLNXK540AH9iM": 7
    }
   },
   {
@@ -192,7 +218,7 @@
     "PLNXK540AH9iM"
    ],
    "pos": {
-    "PLNXK540AH9iM": 6
+    "PLNXK540AH9iM": 8
    }
   },
   {
@@ -270,7 +296,7 @@
     "PLNXK540AH9iM"
    ],
    "pos": {
-    "PLNXK540AH9iM": 7
+    "PLNXK540AH9iM": 9
    }
   },
   {
@@ -361,7 +387,7 @@
     "PLNXK540AH9iM"
    ],
    "pos": {
-    "PLNXK540AH9iM": 8
+    "PLNXK540AH9iM": 10
    }
   },
   {
@@ -387,7 +413,7 @@
     "PLNXK540AH9iM"
    ],
    "pos": {
-    "PLNXK540AH9iM": 9
+    "PLNXK540AH9iM": 11
    }
   },
   {
@@ -400,7 +426,7 @@
     "PLNXK540AH9iM"
    ],
    "pos": {
-    "PLNXK540AH9iM": 10
+    "PLNXK540AH9iM": 12
    }
   },
   {
@@ -413,7 +439,7 @@
     "PLNXK540AH9iM"
    ],
    "pos": {
-    "PLNXK540AH9iM": 11
+    "PLNXK540AH9iM": 13
    }
   },
   {
@@ -426,7 +452,7 @@
     "PLNXK540AH9iM"
    ],
    "pos": {
-    "PLNXK540AH9iM": 12
+    "PLNXK540AH9iM": 14
    }
   },
   {
@@ -3735,7 +3761,7 @@
     "PLNXK540AH9iM"
    ],
    "pos": {
-    "PLNXK540AH9iM": 13
+    "PLNXK540AH9iM": 15
    }
   },
   {
@@ -4691,5 +4717,5 @@
    }
   }
  ],
- "updated": "2026-12-12T22:39Z"
+ "updated": "2026-12-13T02:22Z"
 }
